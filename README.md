@@ -19,3 +19,47 @@
 - JavaScript
 
   ---
+
+  ## 🚀 Objetivos
+
+  - Aplicar conceitos de lógica de programação
+  - Desenvolver interfaces web
+  - Manipular elementos HTML com JavaScript
+  - Trabalhar com organização e estruturação de código
+  - Utilizar Git e GitHub para versionamento
+
+    ---
+    ## ⚙️ Funcionalidades
+
+    - Catálogo de jogos
+    - Exibição de imagens e preços
+    - Apresentação de informações dos produtos
+    - Interação com elementos da interface
+    - Simulação de compras
+    - Navegação entre os produtos
+
+    ---
+    📁 Estrutura do projeto
+
+    <img width="300" height="258" alt="image" src="https://github.com/user-attachments/assets/ec6810ef-d1cc-47bc-b5fe-6a3db4b1330a" />
+
+    ---
+    ## 📚 Conhecimentos aplicados
+
+    - Variáveis e tipos de dados
+    - Operadores aritméticos e relacionais
+    - Estruturas condicionais
+    - Estruturas de repetição
+    - Arrays e funções
+    - Manipulação DOM (básica)
+    - Eventos em JS
+    - Estilização com CSS
+   
+    <p align ="center"> 
+    <strong> DevGames | Desenvolvido por: Nome de Vocês | São Leopoldo 14/12/2026 </strong>
+
+    </p>
+
+
+
+
